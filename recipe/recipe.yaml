@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.23.0"
+  version: "0.24.0"
 
 package:
   name: xtensor-blas
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/xtensor-stack/xtensor-blas/archive/${{ version }}.tar.gz
-  sha256: 3411f56d243b92a22fe3a259bc8b414d851ab167b9d30700a1776c9908e0b595
+  sha256: 6a0e5da408decc9bb8c2f6d8987e2f1a96fb62be3766fbfa5edd0c20c061465b
 
 build:
   number: 0
@@ -22,7 +22,7 @@ requirements:
     - if: unix
       then: make
   host:
-    - xtensor >=0.27.0,<0.28.0
+    - xtensor >=0.28.0,<0.29.0
   run:
     - ${{ pin_compatible('xtensor', upper_bound='x.x') }}
     - blas-devel
